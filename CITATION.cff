@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this software by version. For historical results cite the referenced research preprint separately."
+title: "Kairos Memory Benchmark"
+type: software
+authors:
+  - given-names: "Giampiero"
+    family-names: "Colella"
+version: "1.0.0"
+date-released: "2026-12-26"
+url: "https://kairos-experiment.com/benchmark.html"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - agent memory
+  - evaluation
+  - reproducibility
+  - artificial intelligence
+references:
+  - type: unpublished
+    authors:
+      - given-names: "Giampiero"
+        family-names: "Colella"
+    title: "Your memory metric cannot tell a veridical memory from a counterfeit one: three validity checks for the evaluation of agent memory, and what happens when you run them"
+    doi: "10.5281/zenodo.23910215"
+    year: 2026
